@@ -1,0 +1,464 @@
+{
+  "generated_at": "2026-12-22T04:34:54.661233+09:00",
+  "today": "2026-12-22",
+  "deploy_url": "https://koreansumilim.github.io/acquisition-tax-calc/",
+  "passed": 73,
+  "failed": 0,
+  "total": 73,
+  "metrics": {
+    "desktop_landing": {
+      "docScrollWidth": 1280,
+      "innerWidth": 1280,
+      "offenders": []
+    },
+    "mobile_landing": {
+      "docScrollWidth": 390,
+      "innerWidth": 390,
+      "offenders": []
+    },
+    "console_errors": [],
+    "page_errors": [],
+    "external_requests": [],
+    "failed_requests": []
+  },
+  "results": [
+    {
+      "id": "static.root",
+      "name": "index.html HTTP 200 text/html",
+      "ok": true,
+      "detail": "200 text/html 39789b"
+    },
+    {
+      "id": "static.styles.css",
+      "name": "styles.css HTTP 200 (css)",
+      "ok": true,
+      "detail": "200 text/css 19259b"
+    },
+    {
+      "id": "static.app.js",
+      "name": "app.js HTTP 200 (javascript)",
+      "ok": true,
+      "detail": "200 text/javascript 20442b"
+    },
+    {
+      "id": "static.config.js",
+      "name": "config.js HTTP 200 (javascript)",
+      "ok": true,
+      "detail": "200 text/javascript 3650b"
+    },
+    {
+      "id": "static.robots.txt",
+      "name": "robots.txt HTTP 200 (text/plain)",
+      "ok": true,
+      "detail": "200 text/plain 98b"
+    },
+    {
+      "id": "static.sitemap.xml",
+      "name": "sitemap.xml HTTP 200 (xml)",
+      "ok": true,
+      "detail": "200 text/xml 296b"
+    },
+    {
+      "id": "static.nojekyll",
+      "name": ".nojekyll empty file",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.robots",
+      "name": "robots.txt Allow + Sitemap",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.sitemap",
+      "name": "sitemap.xml loc = deploy URL · lastmod 2026-12-22",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.title",
+      "name": "title: 2027 주택 취득세 계산기 · 생애최초·출산양육 감면 | 첫등기 계산소",
+      "ok": true,
+      "detail": "2027 주택 취득세 계산기 · 생애최초·출산양육 감면 | 첫등기 계산소"
+    },
+    {
+      "id": "seo.description",
+      "name": "description: 2027·6억 이하 1%·생애최초·출산·양육·지방교육세·농어촌특별세·국회 계류",
+      "ok": true,
+      "detail": "197자"
+    },
+    {
+      "id": "seo.canonical",
+      "name": "canonical = deploy URL",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.og",
+      "name": "OG title/description/url/image/type/locale ko_KR",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.twitter",
+      "name": "twitter summary_large_image card",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.verify_meta",
+      "name": "google-site-verification meta tag",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.lang",
+      "name": "html lang=ko + robots index,follow",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.jsonld.faq",
+      "name": "JSON-LD FAQPage 10문항",
+      "ok": true,
+      "detail": "10"
+    },
+    {
+      "id": "seo.jsonld.app",
+      "name": "JSON-LD WebApplication + 무료 offer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.faq_match",
+      "name": "화면 FAQ 10문항 ↔ JSON-LD 질문 완전 일치",
+      "ok": true,
+      "detail": "10 vs 10"
+    },
+    {
+      "id": "policy.constants",
+      "name": "POLICY: 2026-12-22 · 생애최초 200만/300만 · 출산·양육 500만 · 12억 한도",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "policy.base_rate",
+      "name": "baseRate: 6억 1% · 6.5억 1.33% · 7억 1.67% · 7.5억 2% · 8억 2.33% · 9억 3% · 9억↑ 3%",
+      "ok": true,
+      "detail": "[0.01, 0.01, 0.0133, 0.0133, 0.0167, 0.02, 0.0233, 0.03, 0.03, 0.03]"
+    },
+    {
+      "id": "engine.cases",
+      "name": "calcAcquisition 독립 Python 대조 33케이스",
+      "ok": true,
+      "detail": "33/33 "
+    },
+    {
+      "id": "dom.default_total",
+      "name": "기본값(6억·1주택·생애최초 일반) → 총 4,600,000원",
+      "ok": true,
+      "detail": "4,600,000원"
+    },
+    {
+      "id": "dom.default_lines",
+      "name": "취득세율 1% · 취득세 6,000,000원 · 감면 −2,000,000원 · 감면 후 4,000,000원 · 지방교육세 600,000원 · 농특세 0원",
+      "ok": true,
+      "detail": "1% / 6,000,000원 / −2,000,000원 / 600,000원"
+    },
+    {
+      "id": "dom.default_badge",
+      "name": "배지: 1주택 · 표준세율 · 감면 라벨 생애최초",
+      "ok": true,
+      "detail": "1주택 · 표준세율"
+    },
+    {
+      "id": "dom.default_effective",
+      "name": "실효세율 0.77%",
+      "ok": true,
+      "detail": "실효세율 0.77% · 취득세 등 합계"
+    },
+    {
+      "id": "dom.default_note",
+      "name": "감면은 취득세 본세에서만 · 지방교육세·농특세는 감면 전 기준 안내",
+      "ok": true,
+      "detail": "감면은 취득세 본세(산출세액)에서만 빼요. 지방교육세·농어촌특별세는 감면 전 기준으로 계산합니다."
+    },
+    {
+      "id": "dom.8eok",
+      "name": "8억원 → 세율 2.33% · 취득세 18,640,000원 · 감면 후 16,640,000원 · 지방교육세 1,864,000원 · 총 18,504,000원",
+      "ok": true,
+      "detail": "2.33% / 18,640,000원 / 18,504,000원"
+    },
+    {
+      "id": "dom.7eok",
+      "name": "7억원 → 세율 1.67% · 취득세 11,690,000원 · 총 10,859,000원",
+      "ok": true,
+      "detail": "1.67% / 11,690,000원 / 10,859,000원"
+    },
+    {
+      "id": "dom.over_12eok",
+      "name": "15억원 → 3% · 취득세 45,000,000원 · 12억원 초과로 생애최초 감면 불가 · 감면 0원 · 총 49,500,000원 · 사유 표시",
+      "ok": true,
+      "detail": "−0원 / 49,500,000원 / 취득가액 15억원 기준 · 취득가액 12억원 초과 — 생애최초 감면 대상 아님"
+    },
+    {
+      "id": "dom.reduction_none_hidden",
+      "name": "감면 없음 선택 → 감면 행 hidden · first/birth 서브필드 hidden",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "dom.9_5eok_over85",
+      "name": "9.5억·85㎡ 초과·감면 없음 → 취득세 28,500,000원 · 지방교육세 2,850,000원 · 농특세 1,900,000원 · 총 33,250,000원",
+      "ok": true,
+      "detail": "28,500,000원 / 2,850,000원 / 1,900,000원 / 33,250,000원"
+    },
+    {
+      "id": "dom.over85_note",
+      "name": "농특세 라벨 '전용 85㎡ 초과 과세'",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "dom.heavy8",
+      "name": "조정대상지역 2주택 → 8% · 취득세 48,000,000원 · 지방교육세 2,400,000원 · 감면 불가(1가구 1주택 미충족) · 총 50,400,000원 · 배지 '중과 8%'",
+      "ok": true,
+      "detail": "8% (중과) / 50,400,000원 / 중과 8% · 조정대상지역 2주택 / 취득가액 6억원 기준 · 중과 8% · 취득 후 1가구 1주택 요건 미충족 — 감면 대상 아님"
+    },
+    {
+      "id": "dom.temp2",
+      "name": "일시적 2주택 체크 → 1주택 세율 1% · 생애최초 감면 가능 · 총 4,600,000원 · 배지 '일시적 2주택'",
+      "ok": true,
+      "detail": "1% / 4,600,000원 / 일시적 2주택 · 1주택 세율"
+    },
+    {
+      "id": "dom.heavy8_nonadj3",
+      "name": "비조정 3주택·85㎡ 초과 → 8% · 농특세 0.6% 3,600,000원 · 지방교육세 2,400,000원 · 총 54,000,000원",
+      "ok": true,
+      "detail": "3,600,000원 / 54,000,000원"
+    },
+    {
+      "id": "dom.heavy12",
+      "name": "조정대상지역 3주택·85㎡ 초과 → 12% · 농특세 1.0% 6,000,000원 · 지방교육세 2,400,000원 · 총 80,400,000원",
+      "ok": true,
+      "detail": "12% (중과) / 6,000,000원 / 80,400,000원"
+    },
+    {
+      "id": "dom.reset",
+      "name": "초기화 → 6억·1주택·생애최초 일반 · 4,600,000원 복귀",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "dom.birth",
+      "name": "출산·양육 감면(500만원) → 감면 −5,000,000원 · 취득세 1,000,000원 · 총 1,600,000원 · 라벨 출산·양육",
+      "ok": true,
+      "detail": "−5,000,000원 / 1,600,000원"
+    },
+    {
+      "id": "dom.birth_not_ok",
+      "name": "출산·양육 요건 미체크 → 감면 0원 · 총 6,600,000원 · 사유 표시",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "dom.first_small",
+      "name": "생애최초 소형 비아파트(300만원) → 감면 −3,000,000원 · 총 3,600,000원",
+      "ok": true,
+      "detail": "−3,000,000원 / 3,600,000원"
+    },
+    {
+      "id": "dom.first_young",
+      "name": "2027 개편안 40세 미만(300만원) → 감면 −3,000,000원 · 총 3,600,000원 · 노트에 개편안 문구",
+      "ok": true,
+      "detail": "−3,000,000원 / 감면은 취득세 본세(산출세액)에서만 빼요. 지방교육세·농어촌특별세는 감면 전 기준으로 계산합니다. (40세 미만 300만원은 2027 개편안 · 법사위 통과·공포 전 기준)"
+    },
+    {
+      "id": "dom.first_not_ok",
+      "name": "무주택·거주 목적 미체크 → 감면 0원 · 총 6,600,000원",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "dom.copy_result",
+      "name": "결과 복사 → 첫등기 계산소·취득가액 6억원·취득세 6,000,000원·생애최초 감면·총 4,600,000원",
+      "ok": true,
+      "detail": "2027 주택 취득세 — 첫등기 계산소 | 취득가액 6억원 · 1주택 | 취득세율 1% · 취득세 6,000,000원 → 생애최초 감면 −2,000,000원 → 4,000,000원 | 지방교육세 600,000원 · 농어촌특별세 0원 | 총 납부세액 4,600,000원"
+    },
+    {
+      "id": "dom.copy_link",
+      "name": "링크 복사 → p=80000·red=first 포함",
+      "ok": true,
+      "detail": "3/?p=80000&o85=0&cnt=1&adj=0&t2=0&red=first&ft=general&fok=1&fy=0&bok=1?p=80000&o85=0&cnt=1&adj=0&t2=0&red=first&ft=general&fok=1&fy=0&bok=1"
+    },
+    {
+      "id": "dom.query_restore",
+      "name": "쿼리 복원: 9.5억·85㎡ 초과·감면 없음 → 총액·농특세 독립 모델 일치",
+      "ok": true,
+      "detail": "33,250,000원 vs 33,250,000원"
+    },
+    {
+      "id": "dom.query_birth",
+      "name": "쿼리 복원: 출산·양육 → 총 1,600,000원 · birth 서브필드 노출",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "slots.paidkit_default",
+      "name": "기본: AI 부수익 진단기 배너 활성 · CTA = ai-income-finder · target _blank rel noopener",
+      "ok": true,
+      "detail": "https://koreansumilim.github.io/ai-income-finder/"
+    },
+    {
+      "id": "config.coupang_mid_ready",
+      "name": "config.js coupangMidBanner: 기본 enabled:false · url '' · 자연스러운 팁 카피 · 공식 대가성 문구 준비",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "config.coupang_bottom_ready",
+      "name": "config.js coupangBanner: 기본 enabled:false · url '' · 공식 대가성 문구 준비",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "slots.off_by_default",
+      "name": "기본: 쿠팡 중간·하단 슬롯 off (hidden)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "layout.desktop.landing",
+      "name": "desktop 초기 화면 가로 스크롤 0 (1280px)",
+      "ok": true,
+      "detail": "scrollWidth=1280 / inner=1280 / 넘침=0"
+    },
+    {
+      "id": "layout.desktop.faq_open",
+      "name": "desktop FAQ 모두 펼침 가로 스크롤 0",
+      "ok": true,
+      "detail": "scrollWidth=1280 / 넘침=0"
+    },
+    {
+      "id": "layout.mobile.landing",
+      "name": "mobile 초기 화면 가로 스크롤 0 (390px)",
+      "ok": true,
+      "detail": "scrollWidth=390 / inner=390 / 넘침=0"
+    },
+    {
+      "id": "layout.mobile.faq_open",
+      "name": "mobile FAQ 모두 펼침 가로 스크롤 0",
+      "ok": true,
+      "detail": "scrollWidth=390 / 넘침=0"
+    },
+    {
+      "id": "layout.mobile.best",
+      "name": "모바일 기본 결과 4,600,000원",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "layout.mobile.result_overflow",
+      "name": "모바일 결과 영수증 후 가로 스크롤 0",
+      "ok": true,
+      "detail": "scrollWidth=390 / 넘침=0"
+    },
+    {
+      "id": "layout.mobile.tap_target",
+      "name": "모바일 계산 버튼 높이 44px 이상",
+      "ok": true,
+      "detail": "46px"
+    },
+    {
+      "id": "slots.mock_mid_visible_first_load",
+      "name": "중간 쿠팡 팁 카드: 첫 로드부터 상시 노출(계산·입력 전) · 활성 상태",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "slots.mock_mid_link",
+      "name": "중간 카드 전체가 단축 URL 링크 · target _blank · rel noopener sponsored",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "slots.mock_mid_copy",
+      "name": "중간 카드: kicker·title·desc·CTA·쿠팡 파트너스 표기",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "slots.mock_mid_disclosure",
+      "name": "대가성 문구 공식 원문 그대로 + 11px 회색 캡션",
+      "ok": true,
+      "detail": "11px"
+    },
+    {
+      "id": "slots.mock_mid_position",
+      "name": "중간 카드가 입력 카드 바로 아래 · 결과 영수증 위 (겹침 없음)",
+      "ok": true,
+      "detail": "form bottom=1479 mid y=1495 receipt y=1689"
+    },
+    {
+      "id": "slots.mock_bottom_link",
+      "name": "하단 쿠팡 배너: 활성 · 단축 URL · rel noopener sponsored · 공식 대가성 문구",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "slots.mock_stack",
+      "name": "결과 하단: AI 진단기 배너(위) → 쿠팡 배너(아래) 위아래 스택 · 겹침 없음",
+      "ok": true,
+      "detail": "kit y=5302 h=162 / coupang y=5478"
+    },
+    {
+      "id": "slots.mock_order",
+      "name": "순서: 입력 카드 → 중간 카드 → 결과 영수증 → 진단기 배너 → 하단 쿠팡 배너",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "slots.mock_overflow",
+      "name": "배너 3종 활성 상태 데스크톱 가로 스크롤 0",
+      "ok": true,
+      "detail": "scrollWidth=1280 / 넘침=0"
+    },
+    {
+      "id": "slots.mock_mobile",
+      "name": "모바일: 중간 카드 첫 로드부터 노출 · 가로 스크롤 0",
+      "ok": true,
+      "detail": "scrollWidth=390 / 넘침=0"
+    },
+    {
+      "id": "runtime.console",
+      "name": "콘솔 에러 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "runtime.pageerror",
+      "name": "페이지 예외 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "runtime.external",
+      "name": "외부 네트워크 요청 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "runtime.failed",
+      "name": "리소스 로드 실패 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "preview.og",
+      "name": "OG 이미지 previews/og.png 생성 (1200×630)",
+      "ok": true,
+      "detail": "118556b"
+    }
+  ]
+}
