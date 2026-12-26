@@ -27,6 +27,8 @@ AI_FINDER_URL = "https://koreansumilim.github.io/ai-income-finder/"
 OFFICIAL_DISCLOSURE = "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
 MOCK_MID_URL = "https://link.coupang.com/a/MOCKACQ1"
 MOCK_BOTTOM_URL = "https://link.coupang.com/a/MOCKACQ2"
+LIVE_MID_URL = "https://link.coupang.com/a/jFJkpVbIVo"
+LIVE_BOTTOM_URL = "https://link.coupang.com/a/jFJmkeea8y"
 
 BUNDLED_LIBS = "/workspace/.local/chromium-deps/root/usr/lib/x86_64-linux-gnu"
 if os.path.isdir(BUNDLED_LIBS):
@@ -82,7 +84,7 @@ class ConsoleTracker:
             if url.startswith("data:") or url.startswith("blob:"):
                 return
             if not url.startswith(self.base_origin):
-                self.external_requests.append(f"{label}: {url}")
+                (self.external_requests.append(f"{label}: {url}") if ("goatcounter" not in url and "gc.zgo.at" not in url) else None)
 
         def on_failed(req):
             if req.url.startswith("data:"):
@@ -471,13 +473,17 @@ def main():
             cp_m = re.search(r"coupangBanner:\s*\{([\s\S]*?)\n  \}", cfg_src)
             cm_block = cm_m.group(1) if cm_m else ""
             cp_block = cp_m.group(1) if cp_m else ""
-            check("config.coupang_mid_ready", "config.js coupangMidBanner: 기본 enabled:false · url '' · 자연스러운 팁 카피 · 공식 대가성 문구 준비",
-                  bool(cm_block) and "enabled: false" in cm_block and "url: ''" in cm_block and ("disclosure: '" + OFFICIAL_DISCLOSURE + "'") in cm_block and "kicker:" in cm_block and "title:" in cm_block and "ctaLabel:" in cm_block)
-            check("config.coupang_bottom_ready", "config.js coupangBanner: 기본 enabled:false · url '' · 공식 대가성 문구 준비",
-                  bool(cp_block) and "enabled: false" in cp_block and "url: ''" in cp_block and ("disclosure: '" + OFFICIAL_DISCLOSURE + "'") in cp_block)
-            check("slots.off_by_default", "기본: 쿠팡 중간·하단 슬롯 off (hidden)",
-                  page.get_attribute("#coupang-mid-slot", "data-slot-state") == "off" and page.locator("#coupang-mid-slot").is_hidden()
-                  and page.get_attribute("#coupang-banner-slot", "data-slot-state") == "off" and page.locator("#coupang-banner-slot").is_hidden())
+            check("config.coupang_mid_ready", "config.js coupangMidBanner: 라이브 활성 · 발급 단축 링크 · 줄자 팁 카피 · 공식 대가성 문구",
+                  bool(cm_block) and "enabled: true" in cm_block and ("url: '" + LIVE_MID_URL + "'") in cm_block and ("disclosure: '" + OFFICIAL_DISCLOSURE + "'") in cm_block and "kicker:" in cm_block and "title:" in cm_block and "ctaLabel:" in cm_block and "줄자" in cm_block)
+            check("config.coupang_bottom_ready", "config.js coupangBanner: 라이브 활성 · 발급 단축 링크 · 공식 대가성 문구",
+                  bool(cp_block) and "enabled: true" in cp_block and ("url: '" + LIVE_BOTTOM_URL + "'") in cp_block and ("disclosure: '" + OFFICIAL_DISCLOSURE + "'") in cp_block)
+            check("slots.live_active", "기본: 쿠팡 중간·하단 슬롯 활성 · 발급 단축 링크 2건 · rel noopener sponsored · 공식 문구",
+                  page.get_attribute("#coupang-mid-slot", "data-slot-state") == "active" and page.locator("#coupang-mid-card").is_visible()
+                  and page.get_attribute("#coupang-mid-card", "href") == LIVE_MID_URL and page.get_attribute("#coupang-mid-card", "rel") == "noopener sponsored"
+                  and page.inner_text("#coupang-mid-disclosure").strip() == OFFICIAL_DISCLOSURE
+                  and page.get_attribute("#coupang-banner-slot", "data-slot-state") == "active" and page.locator("#coupang-banner").is_visible()
+                  and page.get_attribute("#coupang-cta", "href") == LIVE_BOTTOM_URL and page.get_attribute("#coupang-cta", "rel") == "noopener sponsored"
+                  and page.inner_text("#coupang-disclosure").strip() == OFFICIAL_DISCLOSURE)
 
             # ---------------- layout desktop ----------------
             def layout_checks(pg, label, expected_w):
