@@ -43,7 +43,7 @@ window.ACQUISITION_TAX_CONFIG = {
     title: '첫 집 입주, 등기 끝나고 급하게 사는 것보다 미리 재 두는 치수가 편해요',
     description: '신발장·커튼·가전 자리처럼 이사 전에 줄자로 미리 재 두면 좋은 것들. 계약 후 60일 안에 취득세 신고도 잊지 마세요.',
     ctaLabel: '입주 준비용품 살펴보기',
-    url: 'https://link.coupang.com/a/jFJkpVbIVo',
+    url: 'https://link.coupang.com/a/jFJkpVbIVo?subid=webtool',
     disclosure: '이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.'
   },
 
@@ -56,7 +56,7 @@ window.ACQUISITION_TAX_CONFIG = {
     description: '취득세·등기·대출 흐름을 한 번에 정리한 첫 집 입문서 추천',
     imageUrl: '',
     ctaLabel: '쿠팡에서 보기',
-    url: 'https://link.coupang.com/a/jFJmkeea8y',
+    url: 'https://link.coupang.com/a/jFJmkeea8y?subid=webtool',
     disclosure: '이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.'
   }
 };
